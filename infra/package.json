@@ -9,12 +9,12 @@
     "deploy": "cdk deploy --all --require-approval never -c requireHosting=true"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.273.0",
+    "aws-cdk-lib": "^2.280.1",
     "constructs": "^10.4.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "aws-cdk": "^2.1148.0",
+    "aws-cdk": "^2.1153.0",
     "tsx": "^4.19.0",
     "typescript": "^5.6.0",
     "vitest": "^5.1.0"
